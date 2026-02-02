@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Окна Хаус</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,Arial}
+body{background:#f6f7f9;color:#333}
+.container{max-width:1200px;margin:auto;padding:0 20px}
+
+/* HEADER */
+header{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.1);position:sticky;top:0;z-index:10}
+.top{background:#2c3e50;color:#fff;padding:10px 0}
+.top .container{display:flex;justify-content:space-between}
+.logo{font-size:24px;font-weight:700;color:#fff;text-decoration:none}
+.logo span{color:#3498db}
+nav ul{display:flex;gap:30px;list-style:none;justify-content:center;padding:15px 0}
+nav a{text-decoration:none;color:#333;font-weight:600}
+
+/* HERO */
+.hero{
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1621370465624-6e6a7c6e8d6f");
+background-size:cover;
+color:#fff;
+padding:100px 0;
+text-align:center
+}
+.hero h1{font-size:42px;margin-bottom:15px}
+.hero p{font-size:20px;margin-bottom:30px}
+.btn{background:#ff8c2b;color:#fff;padding:15px 35px;border-radius:4px;text-decoration:none;font-weight:600}
+
+/* CARDS */
+.cards{padding:80px 0}
+.cards-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px
+}
+.card{
+background:#fff;
+border-radius:8px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+overflow:hidden
+}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:25px}
+.card h3{margin-bottom:10px}
+
+/* CALC */
+.calc{
+background:#fff;
+padding:60px 0
+}
+.calc-box{
+background:#f6f7f9;
+padding:40px;
+border-radius:8px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px
+}
+.calc input,.calc select{
+padding:14px;
+width:100%;
+margin-bottom:15px
+}
+
+/* ADVANTAGES */
+.adv{
+background:#2c3e50;
+color:#fff;
+padding:80px 0
+}
+.adv-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+text-align:center
+}
+.adv i{font-size:36px;margin-bottom:15px;color:#ff8c2b}
+
+/* MANAGER */
+.manager{padding:80px 0}
+.manager-box{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center
+}
+.manager img{width:100%;border-radius:8px}
+
+/* FORM */
+.form{background:#fff;padding:80px 0}
+form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px
+}
+input,textarea,select{
+padding:14px;
+font-size:16px
+}
+button{
+background:#ff8c2b;
+color:#fff;
+border:none;
+padding:15px;
+font-size:16px;
+cursor:pointer
+}
+
+/* FOOTER */
+footer{background:#1f2d3a;color:#fff;text-align:center;padding:30px 0}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="top">
+<div class="container">
+<a class="logo">ОКНА <span>ХАУС</span></a>
+<div>+7 (999) 123-45-67</div>
+</div>
+</div>
+<nav>
+<ul>
+<li><a href="#services">Услуги</a></li>
+<li><a href="#calc">Рассчёт</a></li>
+<li><a href="#form">Заявка</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div class="container">
+<h1>Остекление под ключ</h1>
+<p>Квартиры • Дома • Балконы</p>
+<a href="#form" class="btn">Оставить заявку</a>
+</div>
+</section>
+
+<section class="cards" id="services">
+<div class="container">
+<div class="cards-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581092334494-1e7f1c0cbd1f">
+<div class="card-body">
+<h3>Квартиры</h3>
+<p>Шумо- и теплоизоляция</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<div class="card-body">
+<h3>Дома</h3>
+<p>Энергоэффективные окна</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1599420186946-7b8b1f3c9f1a">
+<div class="card-body">
+<h3>Балконы</h3>
+<p>Остекление и утепление</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="calc" id="calc">
+<div class="container">
+<div class="calc-box">
+<div>
+<h2>Рассчитайте стоимость</h2>
+<p>Заполните параметры</p>
+</div>
+<div>
+<input placeholder="Ширина, мм">
+<input placeholder="Высота, мм">
+<select>
+<option>Тип остекления</option>
